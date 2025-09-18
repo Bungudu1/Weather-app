@@ -1,0 +1,40 @@
+:root{
+  --card-radius: 12px;
+}
+
+/* Smooth background changes */
+.bg-transition {
+  transition: background 0.8s ease, color 0.4s ease;
+  min-height: 100vh;
+  background: linear-gradient(180deg,#e6f7ff 0%, #ffffff 100%);
+}
+
+/* Weather-specific backgrounds */
+.bg-clear { background: linear-gradient(180deg,#ffe680 0%, #ffe0b2 100%); }
+.bg-clouds { background: linear-gradient(180deg,#cfd9e3 0%, #e2ebf5 100%); }
+.bg-rain { background: linear-gradient(180deg,#a3b3c8 0%, #6e8aa3 100%); color: #fff; }
+.bg-thunder { background: linear-gradient(180deg,#3b3b98 0%, #222744 100%); color: #fff; }
+.bg-snow { background: linear-gradient(180deg,#e6f0ff 0%, #ffffff 100%); }
+.bg-mist { background: linear-gradient(180deg,#dfe6e9 0%, #f5f7fa 100%); }
+
+/* Weather card display */
+.weather-card {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  border-radius: var(--card-radius);
+}
+.weather-main {
+  flex: 1;
+}
+.weather-icon img {
+  width: 120px;
+  height: 120px;
+}
+
+/* small screens */
+@media (max-width: 576px) {
+  .weather-icon img { width: 88px; height: 88px; }
+}

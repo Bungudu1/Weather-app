@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather App — Bootstrap</title>
+
+  <!-- Bootstrap CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons (optional) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Your styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-transition">
+
+  <main class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-md-10">
+
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h1 class="card-title mb-3 text-center">🌤 Weather Wits</h1>
+
+            <!-- Search row -->
+            <form id="searchForm" class="row g-2 align-items-center">
+              <div class="col-sm-7">
+                <input id="searchInput" class="form-control form-control-lg" type="search" placeholder="Enter city, e.g. Lagos, London..." aria-label="Search city">
+              </div>
+
+              <div class="col-sm-3">
+                <select id="quickCities" class="form-select form-select-lg">
+                  <option selected disabled>Quick cities</option>
+                  <option>Lagos</option>
+                  <option>Abuja</option>
+                  <option>Kano</option>
+                  <option>London</option>
+                  <option>New York</option>
+                  <option>Cairo</option>
+                </select>
+              </div>
+
+              <div class="col-sm-2 d-grid">
+                <button id="searchBtn" type="submit" class="btn btn-primary btn-lg">Search</button>
+              </div>
+            </form>
+
+            <!-- buttons: geolocation and units -->
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <div>
+                <button id="geoBtn" class="btn btn-outline-secondary btn-sm">
+                  <i class="bi bi-geo-alt"></i> Use my location
+                </button>
+                <button id="clearBtn" class="btn btn-outline-danger btn-sm">Clear</button>
+              </div>
+              <div>
+                <div class="btn-group" role="group" aria-label="units">
+                  <input type="radio" class="btn-check" name="units" id="unitC" autocomplete="off" checked>
+                  <label class="btn btn-outline-secondary btn-sm" for="unitC">°C</label>
+
+                  <input type="radio" class="btn-check" name="units" id="unitF" autocomplete="off">
+                  <label class="btn btn-outline-secondary btn-sm" for="unitF">°F</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- result area -->
+            <div id="result" class="mt-4"></div>
+
+            <!-- small note -->
+            <p class="small mt-3 text-muted text-center">API: OpenWeatherMap (free tier). Host for free: GitHub Pages / Netlify.</p>
+
+          </div>
+        </div>
+
+        <footer class="text-center mt-3">
+          <small class="text-muted">Built with Bootstrap • Free to host</small>
+        </footer>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Bootstrap bundle (includes JS for components) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Your script -->
+  <script src="script.js"></script>
+</body>
+</html>
